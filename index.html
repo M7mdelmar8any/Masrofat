@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>مصاريفي</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <style>
 :root{--bg:#f6f7f9;--card:#fff;--tx:#1d2430;--mu:#6b7280;--bd:#e5e7eb;--in:#16a34a;--out:#dc2626;--ac:#2563eb;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -106,5 +110,6 @@ $("list").innerHTML=es.length?es.map(e=>`<div class="item"><div><b>${e.c}</b><sm
 $("list").addEventListener("click",ev=>{const b=ev.target.closest(".x");if(b)del(Number(b.dataset.id))});
 $("m").onchange=render;setType("o");render();
 </script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>{navigator.serviceWorker.register("sw.js").catch(()=>{})})}</script>
 </body>
 </html>
